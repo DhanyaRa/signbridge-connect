@@ -2,42 +2,61 @@
 
 ## AI-Powered Two-Way Sign Language Communication
 
-SignBridge Connect is an accessibility-focused web application designed to support communication between sign-language users and people who may not understand sign language.
+**SignBridge Connect** is an accessibility-focused application designed to help bridge communication between sign-language users and people who may not understand sign language.
+The project explores two-way communication through **sign, speech, and text**, combining camera-based interaction with an accessible and user-friendly interface.
 
-The project explores camera-based sign recognition, speech and text interaction, and an accessible interface to create a more inclusive communication experience.
+---
 
-## Key Features
+## ✨ Key Features
 
-- Camera-based sign language interaction
-- Sign-to-text communication
-- Speech and text interaction
-- Interactive sign-language learning section
-- Emergency communication support
-- User settings and accessibility-focused interface
-- Visual feedback during camera interaction
+- 📷 **Camera-Based Sign Interaction** — Supports camera-driven sign language interaction.
+- 🔄 **Two-Way Communication** — Explores Sign → Text/Speech and Speech/Text → Sign communication.
+- 💬 **Chat Interface** — Provides a communication space for text and supported communication modes.
+- 📚 **Learn Section** — Helps users explore commonly used sign-language vocabulary.
+- 🚨 **Emergency Support** — Provides quick access to emergency communication options.
+- ⚙️ **Accessibility Settings** — Includes user preferences designed around an accessible experience.
+- 🟢 **Visual Feedback** — Provides visual feedback during camera interaction.
 
-## How It Works
+---
 
-```text
-User Input
-    |
-    +------------------+
-    |                  |
-  Camera          Speech / Text
-    |                  |
-    v                  v
-Sign Recognition   Text Processing
-    |                  |
-    +--------+---------+
-             |
-             v
-       Communication
-    Text / Speech / Sign
-## Application Sections
+## 🔄 How It Works
+
+```
+             USER INPUT
+                 │
+        ┌────────┴────────┐
+        │                 │
+      Camera          Speech / Text
+        │                 │
+        ▼                 ▼
+ Sign Recognition    Text / Speech
+        │              Processing
+        └────────┬────────┘
+                 │
+                 ▼
+          COMMUNICATION
+          │      │      │
+          ▼      ▼      ▼
+        Text   Speech   Sign
+```
+
+The application is designed around two primary communication directions:
+**Sign → Text / Speech**
+Camera-based interaction can be used to recognize supported signs and communicate their meaning through text or speech.
+**Speech / Text → Sign**
+The reverse communication flow explores how spoken or written communication can be represented in a form that supports sign-language users.
+
+---
+
+## 📱 Application Sections
+
+### Home
+
+Provides the main entry point to the application's communication and accessibility features.
 
 ### Camera
 
-Provides the camera-based interaction experience for recognizing supported signs.
+Provides the camera-based interaction experience for supported sign recognition and visual feedback.
 
 ### Chat
 
@@ -45,70 +64,107 @@ Provides a communication interface for interacting through text and supported co
 
 ### Learn
 
-Provides visual references for learning commonly used signs and vocabulary.
+Provides an interactive learning space for exploring commonly used sign-language vocabulary.
 
 ### Emergency
 
-Provides an interface designed to support quick access to emergency communication options.
+Provides quick access to emergency communication options when assistance may be required.
 
 ### Settings
 
 Provides application preferences and accessibility-related configuration options.
 
-## Technology Stack
+---
 
-- React
-- TypeScript
-- Vite
-- Tailwind CSS
-- MediaPipe
-- Firebase
-- Python-based AI/backend components
+## 🛠️ Technology Stack
 
-## Project Highlights
+| AreaTechnologies          |                         |
+| ------------------------- | ----------------------- |
+| Frontend                  | React, TypeScript, Vite |
+| UI                        | Tailwind CSS            |
+| Computer Vision           | MediaPipe               |
+| Backend / AI              | Python-based components |
+| Authentication & Services | Firebase                |
+| Development               | Git & GitHub            |
 
-### Two-Way Communication
+> **Showcase repository:** This public repository intentionally contains presentation material and selected screenshots. Source code, backend implementation, AI resources, datasets, models, and development assets are not included.
 
-The project is designed around two communication directions:
+---
 
-**Sign ? Text / Speech**
+## 🎯 Project Highlights
 
-Camera input can be used to recognize supported signs and communicate their meaning through text and speech.
+### Two-Way Accessibility
 
-**Speech / Text ? Sign**
+SignBridge Connect is designed around communication in both directions rather than treating sign-language recognition as a one-way conversion system.
 
-The application also explores the reverse communication flow to help bridge interactions between sign-language users and non-signers.
+### Camera-Based Interaction
+
+The project explores camera-based recognition to make communication more natural and interactive.
 
 ### Learning Support
 
-The Learn section provides visual sign references to help users explore and learn sign-language vocabulary.
+The Learn section complements the communication features by providing a way to explore sign-language vocabulary.
 
-### Emergency Support
+### Emergency Communication
 
-An emergency section is included to provide quick access to important communication options when assistance is required.
+An emergency-focused section provides a dedicated pathway for quickly accessing important communication options.
 
-## Screenshots
+### Accessibility-Focused Design
 
-Application screenshots will be added here.
+The interface is designed with simplicity, visual feedback, and ease of interaction in mind.
 
-## Architecture
+---
 
-A high-level architecture and application workflow diagram will be added here.
+## 📸 Screenshots
 
-## Project Status
+### Home
+<img width="1600" height="757" alt="home" src="https://github.com/user-attachments/assets/186bc8d3-c439-4f5f-9ffa-a4b8ea4841cd" />
 
-This is the public showcase repository for SignBridge Connect.
+### Camera
+<img width="1600" height="777" alt="camera" src="https://github.com/user-attachments/assets/70750c3e-fa73-4e95-aad1-2c04b58a73da" />
 
-The complete development implementation, including private AI/backend resources and development assets, is maintained separately.
+### Chat
+<img width="1600" height="763" alt="chat" src="https://github.com/user-attachments/assets/1dfbf230-d512-4bbe-93a2-d2e2eccb2ce1" />
 
-## Developer
+### Learn
+<img width="1600" height="760" alt="learn" src="https://github.com/user-attachments/assets/75cb96a0-89ef-4104-97c8-56cadb806a00" />
 
-**Dhanya Rao**
+### Emergency
+<img width="1600" height="590" alt="emergency" src="https://github.com/user-attachments/assets/3ee15f6c-8bad-4a8d-8f64-24b279c5687a" />
 
-B.Tech Computer Science and Engineering  
-MIT-ADT University, Pune
+---
 
-## License
+## 🏗️ High-Level Architecture
 
-This project is presented for educational and portfolio purposes.
+```
+┌───────────────────────────────┐
+│       SignBridge Connect      │
+│          User Interface       │
+└───────────────┬───────────────┘
+                │
+       ┌────────┴─────────┐
+       │                  │
+       ▼                  ▼
+ Camera Interaction   Speech / Text
+       │                  │
+       ▼                  ▼
+ Sign Recognition     Processing
+       │                  │
+       └────────┬─────────┘
+                │
+                ▼
+       Communication Layer
+                │
+        ┌───────┼────────┐
+        ▼       ▼        ▼
+       Text   Speech    Sign
+```
 
+This diagram represents the **conceptual workflow** of the application rather than its implementation details.
+
+---
+
+## 📌 Project Status
+
+SignBridge Connect is presented here as a **portfolio and project showcase**.
+The public repository intentionally contains presentation material and selected screenshots rather than the complete development implementation.
